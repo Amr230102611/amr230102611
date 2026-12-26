@@ -1,7 +1,21 @@
 # WebSecService
 
-This folder contains the early Laravel 11 version of my university web development project. The [homepage route](routes/web.php) renders a [Blade page](resources/views/welcome.blade.php) with Bootstrap assets.
+**University web development project** · PHP · Laravel · Blade · Bootstrap
 
-The [full WebSecService project](https://github.com/Amr230102611/WebSecService230102611) includes registration, social sign-in, role-based permissions, product management and customer purchases. Its README covers local setup and follows a purchase through the application.
+I started WebSecService with a small Laravel exercise and developed it into a storefront with customer accounts, employee permissions and product purchases.
 
-[Back to my GitHub profile](https://github.com/Amr230102611)
+**[Explore the full WebSecService application →](https://github.com/Amr230102611/WebSecService230102611)**
+
+## The first exercise
+
+The Laravel 11 project in this folder displays the numbers 1 through 100 and highlights the primes. It shows how a request moves from a Laravel route to a page rendered on the server.
+
+1. The [homepage route](./routes/web.php) loads the welcome view.
+2. The [Blade template](./resources/views/welcome.blade.php) checks each number with a PHP function and assigns a Bootstrap badge color.
+3. Prime numbers appear in blue and the remaining numbers appear in gray.
+
+## The full application
+
+The [Laravel 12 version](https://github.com/Amr230102611/WebSecService230102611) expands the project into a store. Customers can browse products, filter by price and pay with account credit. The purchase controller checks the customer's role, stock and available credit before completing an order.
+
+[Setup guide](https://github.com/Amr230102611/WebSecService230102611#explore-the-app-locally) · [Product controller](https://github.com/Amr230102611/WebSecService230102611/blob/main/WebSec230102611/app/Http/Controllers/Web/ProductsController.php) · [My GitHub profile](https://github.com/Amr230102611)
